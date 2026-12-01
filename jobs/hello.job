@@ -1,0 +1,26 @@
+#!/bin/bash
+#SBATCH -J hello
+#SBATCH -N 2
+#SBATCH --ntasks-per-node=2
+#SBATCH --exclusive
+#SBATCH -t 00:05:00
+#SBATCH -o ../saidas/%x.%j.out
+
+# Exemplo 01-hello do lad-go-mpi em 2 nós + lscpu de um nó de computação.
+# Pré-requisito: lad-go-mpi clonado em ~/lad-go-mpi e compilado (make).
+#   cd jobs && sbatch hello.job
+
+export PATH=/LADAPPs/OpenMPI/openmpi-4.1.1/bin:$PATH
+export LD_LIBRARY_PATH=/LADAPPs/OpenMPI/openmpi-4.1.1/lib:$LD_LIBRARY_PATH
+
+echo "Início: $(date)"
+echo "Job:    $SLURM_JOB_ID"
+echo "Nós:    $SLURM_JOB_NODELIST"
+
+echo "== 01-hello"
+mpirun -np 4 --map-by ppr:2:node ~/lad-go-mpi/bin/01-hello
+
+echo "== lscpu ($(hostname))"
+lscpu
+
+echo "Fim:    $(date)"

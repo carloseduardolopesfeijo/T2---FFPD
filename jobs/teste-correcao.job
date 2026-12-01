@@ -1,0 +1,35 @@
+#!/bin/bash
+#SBATCH -J teste
+#SBATCH -N 2
+#SBATCH --ntasks-per-node=8
+#SBATCH --exclusive
+#SBATCH -t 00:15:00
+#SBATCH -o ../saidas/%x.%j.out
+
+# NÃO é medição: confere que a versão paralela imprime a mesma verificação
+# que a sequencial, para vários números de processos, inclusive N não divisível
+# por P e P > N. Rodar antes das medições:  cd jobs && sbatch teste-correcao.job
+
+export PATH=/LADAPPs/OpenMPI/openmpi-4.1.1/bin:$PATH
+export LD_LIBRARY_PATH=/LADAPPs/OpenMPI/openmpi-4.1.1/lib:$LD_LIBRARY_PATH
+
+echo "Início: $(date)"
+echo "Job:    $SLURM_JOB_ID"
+echo "Nós:    $SLURM_JOB_NODELIST"
+
+falhas=0
+for n in 7 500 1000; do
+  ../sequencial/sequencial -n $n | sed -n '/Verificação/,$p' > /tmp/seq_$$.txt
+  for np in 1 2 3 5 8 13 16; do
+    mpirun -np $np ../paralelo/paralelo -n $n | sed -n '/Verificação/,$p' > /tmp/par_$$.txt
+    if diff -q /tmp/seq_$$.txt /tmp/par_$$.txt > /dev/null; then
+      echo "OK    N=$n P=$np"
+    else
+      echo "FALHA N=$n P=$np"; diff /tmp/seq_$$.txt /tmp/par_$$.txt; falhas=$((falhas+1))
+    fi
+  done
+done
+rm -f /tmp/seq_$$.txt /tmp/par_$$.txt
+echo "Falhas: $falhas"
+
+echo "Fim:    $(date)"
