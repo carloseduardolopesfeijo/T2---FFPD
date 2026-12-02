@@ -3,7 +3,7 @@
 #SBATCH -N 1
 #SBATCH -n 1
 #SBATCH --exclusive
-#SBATCH -t 01:00:00
+#SBATCH -t 03:00:00
 #SBATCH -o ../saidas/%x.%j.out
 
 # Medição da versão sequencial: 10 repetições com N = 5000, num nó exclusivo.

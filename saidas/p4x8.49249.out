@@ -1,0 +1,465 @@
+Início: Wed Dec  2 01:13:15 -03 2026
+Job:    49249
+Nós:    atlantica[03-06]
+Config: nos=4 ppn=8 np=32
+== Repetição 1
+Paralelo: N=5000, processos=32
+Tempo de geração:       0.688 s
+Tempo de distribuição:  14.483 s
+Tempo de cálculo:       15.612 s
+Tempo de coleta:        1.540 s
+Tempo total:            32.323 s
+Tempo de cálculo por processo:
+  rank 0: 15.528 s
+  rank 1: 15.487 s
+  rank 2: 15.401 s
+  rank 3: 15.404 s
+  rank 4: 15.536 s
+  rank 5: 15.581 s
+  rank 6: 15.545 s
+  rank 7: 15.611 s
+  rank 8: 15.409 s
+  rank 9: 15.309 s
+  rank 10: 15.369 s
+  rank 11: 15.364 s
+  rank 12: 15.449 s
+  rank 13: 15.441 s
+  rank 14: 15.441 s
+  rank 15: 15.434 s
+  rank 16: 15.479 s
+  rank 17: 15.398 s
+  rank 18: 15.434 s
+  rank 19: 15.431 s
+  rank 20: 15.390 s
+  rank 21: 15.344 s
+  rank 22: 15.342 s
+  rank 23: 15.345 s
+  rank 24: 15.397 s
+  rank 25: 15.355 s
+  rank 26: 15.292 s
+  rank 27: 15.381 s
+  rank 28: 15.393 s
+  rank 29: 15.325 s
+  rank 30: 15.439 s
+  rank 31: 15.432 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 2
+Paralelo: N=5000, processos=32
+Tempo de geração:       0.691 s
+Tempo de distribuição:  14.518 s
+Tempo de cálculo:       15.582 s
+Tempo de coleta:        1.502 s
+Tempo total:            32.294 s
+Tempo de cálculo por processo:
+  rank 0: 15.535 s
+  rank 1: 15.446 s
+  rank 2: 15.442 s
+  rank 3: 15.427 s
+  rank 4: 15.572 s
+  rank 5: 15.582 s
+  rank 6: 15.582 s
+  rank 7: 15.576 s
+  rank 8: 15.378 s
+  rank 9: 15.420 s
+  rank 10: 15.320 s
+  rank 11: 15.332 s
+  rank 12: 15.482 s
+  rank 13: 15.420 s
+  rank 14: 15.402 s
+  rank 15: 15.401 s
+  rank 16: 15.477 s
+  rank 17: 15.417 s
+  rank 18: 15.422 s
+  rank 19: 15.429 s
+  rank 20: 15.354 s
+  rank 21: 15.390 s
+  rank 22: 15.369 s
+  rank 23: 15.344 s
+  rank 24: 15.393 s
+  rank 25: 15.356 s
+  rank 26: 15.288 s
+  rank 27: 15.366 s
+  rank 28: 15.458 s
+  rank 29: 15.389 s
+  rank 30: 15.430 s
+  rank 31: 15.358 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 3
+Paralelo: N=5000, processos=32
+Tempo de geração:       0.690 s
+Tempo de distribuição:  14.489 s
+Tempo de cálculo:       15.617 s
+Tempo de coleta:        1.499 s
+Tempo total:            32.295 s
+Tempo de cálculo por processo:
+  rank 0: 15.519 s
+  rank 1: 15.458 s
+  rank 2: 15.463 s
+  rank 3: 15.455 s
+  rank 4: 15.616 s
+  rank 5: 15.544 s
+  rank 6: 15.500 s
+  rank 7: 15.494 s
+  rank 8: 15.412 s
+  rank 9: 15.381 s
+  rank 10: 15.379 s
+  rank 11: 15.376 s
+  rank 12: 15.446 s
+  rank 13: 15.452 s
+  rank 14: 15.452 s
+  rank 15: 15.432 s
+  rank 16: 15.493 s
+  rank 17: 15.397 s
+  rank 18: 15.402 s
+  rank 19: 15.396 s
+  rank 20: 15.313 s
+  rank 21: 15.300 s
+  rank 22: 15.350 s
+  rank 23: 15.419 s
+  rank 24: 15.371 s
+  rank 25: 15.398 s
+  rank 26: 15.278 s
+  rank 27: 15.387 s
+  rank 28: 15.429 s
+  rank 29: 15.433 s
+  rank 30: 15.365 s
+  rank 31: 15.417 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 4
+Paralelo: N=5000, processos=32
+Tempo de geração:       0.690 s
+Tempo de distribuição:  14.541 s
+Tempo de cálculo:       15.612 s
+Tempo de coleta:        1.540 s
+Tempo total:            32.382 s
+Tempo de cálculo por processo:
+  rank 0: 15.550 s
+  rank 1: 15.401 s
+  rank 2: 15.401 s
+  rank 3: 15.443 s
+  rank 4: 15.576 s
+  rank 5: 15.532 s
+  rank 6: 15.611 s
+  rank 7: 15.532 s
+  rank 8: 15.412 s
+  rank 9: 15.307 s
+  rank 10: 15.373 s
+  rank 11: 15.374 s
+  rank 12: 15.450 s
+  rank 13: 15.450 s
+  rank 14: 15.451 s
+  rank 15: 15.427 s
+  rank 16: 15.477 s
+  rank 17: 15.420 s
+  rank 18: 15.426 s
+  rank 19: 15.370 s
+  rank 20: 15.375 s
+  rank 21: 15.371 s
+  rank 22: 15.368 s
+  rank 23: 15.366 s
+  rank 24: 15.361 s
+  rank 25: 15.305 s
+  rank 26: 15.291 s
+  rank 27: 15.421 s
+  rank 28: 15.274 s
+  rank 29: 15.436 s
+  rank 30: 15.445 s
+  rank 31: 15.261 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 5
+Paralelo: N=5000, processos=32
+Tempo de geração:       0.690 s
+Tempo de distribuição:  14.476 s
+Tempo de cálculo:       15.619 s
+Tempo de coleta:        1.507 s
+Tempo total:            32.291 s
+Tempo de cálculo por processo:
+  rank 0: 15.524 s
+  rank 1: 15.458 s
+  rank 2: 15.454 s
+  rank 3: 15.466 s
+  rank 4: 15.618 s
+  rank 5: 15.525 s
+  rank 6: 15.520 s
+  rank 7: 15.500 s
+  rank 8: 15.410 s
+  rank 9: 15.356 s
+  rank 10: 15.376 s
+  rank 11: 15.377 s
+  rank 12: 15.475 s
+  rank 13: 15.392 s
+  rank 14: 15.417 s
+  rank 15: 15.407 s
+  rank 16: 15.476 s
+  rank 17: 15.439 s
+  rank 18: 15.393 s
+  rank 19: 15.402 s
+  rank 20: 15.325 s
+  rank 21: 15.312 s
+  rank 22: 15.366 s
+  rank 23: 15.406 s
+  rank 24: 15.413 s
+  rank 25: 15.318 s
+  rank 26: 15.367 s
+  rank 27: 15.242 s
+  rank 28: 15.440 s
+  rank 29: 15.351 s
+  rank 30: 15.443 s
+  rank 31: 15.335 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 6
+Paralelo: N=5000, processos=32
+Tempo de geração:       0.691 s
+Tempo de distribuição:  14.307 s
+Tempo de cálculo:       15.589 s
+Tempo de coleta:        1.518 s
+Tempo total:            32.106 s
+Tempo de cálculo por processo:
+  rank 0: 15.519 s
+  rank 1: 15.445 s
+  rank 2: 15.435 s
+  rank 3: 15.442 s
+  rank 4: 15.589 s
+  rank 5: 15.579 s
+  rank 6: 15.519 s
+  rank 7: 15.579 s
+  rank 8: 15.357 s
+  rank 9: 15.401 s
+  rank 10: 15.345 s
+  rank 11: 15.407 s
+  rank 12: 15.464 s
+  rank 13: 15.427 s
+  rank 14: 15.366 s
+  rank 15: 15.469 s
+  rank 16: 15.454 s
+  rank 17: 15.467 s
+  rank 18: 15.403 s
+  rank 19: 15.456 s
+  rank 20: 15.411 s
+  rank 21: 15.342 s
+  rank 22: 15.342 s
+  rank 23: 15.339 s
+  rank 24: 15.433 s
+  rank 25: 15.312 s
+  rank 26: 15.310 s
+  rank 27: 15.315 s
+  rank 28: 15.446 s
+  rank 29: 15.386 s
+  rank 30: 15.377 s
+  rank 31: 15.374 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 7
+Paralelo: N=5000, processos=32
+Tempo de geração:       0.688 s
+Tempo de distribuição:  14.469 s
+Tempo de cálculo:       15.590 s
+Tempo de coleta:        1.517 s
+Tempo total:            32.264 s
+Tempo de cálculo por processo:
+  rank 0: 15.512 s
+  rank 1: 15.476 s
+  rank 2: 15.470 s
+  rank 3: 15.478 s
+  rank 4: 15.590 s
+  rank 5: 15.568 s
+  rank 6: 15.560 s
+  rank 7: 15.561 s
+  rank 8: 15.338 s
+  rank 9: 15.441 s
+  rank 10: 15.338 s
+  rank 11: 15.340 s
+  rank 12: 15.486 s
+  rank 13: 15.419 s
+  rank 14: 15.406 s
+  rank 15: 15.395 s
+  rank 16: 15.475 s
+  rank 17: 15.451 s
+  rank 18: 15.407 s
+  rank 19: 15.376 s
+  rank 20: 15.388 s
+  rank 21: 15.348 s
+  rank 22: 15.346 s
+  rank 23: 15.266 s
+  rank 24: 15.417 s
+  rank 25: 15.246 s
+  rank 26: 15.363 s
+  rank 27: 15.305 s
+  rank 28: 15.462 s
+  rank 29: 15.417 s
+  rank 30: 15.270 s
+  rank 31: 15.399 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 8
+Paralelo: N=5000, processos=32
+Tempo de geração:       0.690 s
+Tempo de distribuição:  14.528 s
+Tempo de cálculo:       15.581 s
+Tempo de coleta:        1.530 s
+Tempo total:            32.328 s
+Tempo de cálculo por processo:
+  rank 0: 15.514 s
+  rank 1: 15.433 s
+  rank 2: 15.508 s
+  rank 3: 15.417 s
+  rank 4: 15.580 s
+  rank 5: 15.578 s
+  rank 6: 15.576 s
+  rank 7: 15.563 s
+  rank 8: 15.413 s
+  rank 9: 15.308 s
+  rank 10: 15.357 s
+  rank 11: 15.371 s
+  rank 12: 15.452 s
+  rank 13: 15.414 s
+  rank 14: 15.391 s
+  rank 15: 15.435 s
+  rank 16: 15.464 s
+  rank 17: 15.416 s
+  rank 18: 15.422 s
+  rank 19: 15.415 s
+  rank 20: 15.375 s
+  rank 21: 15.367 s
+  rank 22: 15.365 s
+  rank 23: 15.378 s
+  rank 24: 15.441 s
+  rank 25: 15.284 s
+  rank 26: 15.289 s
+  rank 27: 15.284 s
+  rank 28: 15.371 s
+  rank 29: 15.436 s
+  rank 30: 15.457 s
+  rank 31: 15.222 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 9
+Paralelo: N=5000, processos=32
+Tempo de geração:       0.690 s
+Tempo de distribuição:  14.379 s
+Tempo de cálculo:       15.634 s
+Tempo de coleta:        1.484 s
+Tempo total:            32.188 s
+Tempo de cálculo por processo:
+  rank 0: 15.494 s
+  rank 1: 15.505 s
+  rank 2: 15.425 s
+  rank 3: 15.491 s
+  rank 4: 15.634 s
+  rank 5: 15.502 s
+  rank 6: 15.503 s
+  rank 7: 15.484 s
+  rank 8: 15.364 s
+  rank 9: 15.405 s
+  rank 10: 15.302 s
+  rank 11: 15.367 s
+  rank 12: 15.481 s
+  rank 13: 15.424 s
+  rank 14: 15.406 s
+  rank 15: 15.415 s
+  rank 16: 15.465 s
+  rank 17: 15.412 s
+  rank 18: 15.470 s
+  rank 19: 15.406 s
+  rank 20: 15.370 s
+  rank 21: 15.326 s
+  rank 22: 15.393 s
+  rank 23: 15.321 s
+  rank 24: 15.438 s
+  rank 25: 15.294 s
+  rank 26: 15.292 s
+  rank 27: 15.284 s
+  rank 28: 15.453 s
+  rank 29: 15.430 s
+  rank 30: 15.431 s
+  rank 31: 15.240 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 10
+Paralelo: N=5000, processos=32
+Tempo de geração:       0.689 s
+Tempo de distribuição:  14.460 s
+Tempo de cálculo:       15.592 s
+Tempo de coleta:        1.486 s
+Tempo total:            32.227 s
+Tempo de cálculo por processo:
+  rank 0: 15.533 s
+  rank 1: 15.435 s
+  rank 2: 15.432 s
+  rank 3: 15.433 s
+  rank 4: 15.592 s
+  rank 5: 15.563 s
+  rank 6: 15.553 s
+  rank 7: 15.561 s
+  rank 8: 15.385 s
+  rank 9: 15.414 s
+  rank 10: 15.339 s
+  rank 11: 15.335 s
+  rank 12: 15.459 s
+  rank 13: 15.437 s
+  rank 14: 15.452 s
+  rank 15: 15.438 s
+  rank 16: 15.478 s
+  rank 17: 15.436 s
+  rank 18: 15.411 s
+  rank 19: 15.377 s
+  rank 20: 15.394 s
+  rank 21: 15.355 s
+  rank 22: 15.339 s
+  rank 23: 15.347 s
+  rank 24: 15.427 s
+  rank 25: 15.358 s
+  rank 26: 15.392 s
+  rank 27: 15.197 s
+  rank 28: 15.308 s
+  rank 29: 15.438 s
+  rank 30: 15.463 s
+  rank 31: 15.370 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+Fim:    Wed Dec  2 01:18:42 -03 2026

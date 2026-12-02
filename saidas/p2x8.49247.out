@@ -1,0 +1,305 @@
+Início: Wed Dec  2 01:06:10 -03 2026
+Job:    49247
+Nós:    atlantica[03-04]
+Config: nos=2 ppn=8 np=16
+== Repetição 1
+Paralelo: N=5000, processos=16
+Tempo de geração:       0.689 s
+Tempo de distribuição:  4.599 s
+Tempo de cálculo:       31.097 s
+Tempo de coleta:        0.581 s
+Tempo total:            36.967 s
+Tempo de cálculo por processo:
+  rank 0: 30.900 s
+  rank 1: 30.907 s
+  rank 2: 30.780 s
+  rank 3: 30.857 s
+  rank 4: 31.097 s
+  rank 5: 31.090 s
+  rank 6: 31.027 s
+  rank 7: 31.043 s
+  rank 8: 30.811 s
+  rank 9: 30.704 s
+  rank 10: 30.692 s
+  rank 11: 30.632 s
+  rank 12: 30.878 s
+  rank 13: 30.841 s
+  rank 14: 30.837 s
+  rank 15: 30.830 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 2
+Paralelo: N=5000, processos=16
+Tempo de geração:       0.690 s
+Tempo de distribuição:  4.551 s
+Tempo de cálculo:       31.070 s
+Tempo de coleta:        0.593 s
+Tempo total:            36.903 s
+Tempo de cálculo por processo:
+  rank 0: 30.929 s
+  rank 1: 30.906 s
+  rank 2: 30.816 s
+  rank 3: 30.847 s
+  rank 4: 31.070 s
+  rank 5: 31.018 s
+  rank 6: 31.041 s
+  rank 7: 31.056 s
+  rank 8: 30.759 s
+  rank 9: 30.779 s
+  rank 10: 30.572 s
+  rank 11: 30.643 s
+  rank 12: 30.904 s
+  rank 13: 30.829 s
+  rank 14: 30.817 s
+  rank 15: 30.824 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 3
+Paralelo: N=5000, processos=16
+Tempo de geração:       0.690 s
+Tempo de distribuição:  4.548 s
+Tempo de cálculo:       31.065 s
+Tempo de coleta:        0.547 s
+Tempo total:            36.850 s
+Tempo de cálculo por processo:
+  rank 0: 30.990 s
+  rank 1: 30.784 s
+  rank 2: 30.756 s
+  rank 3: 30.795 s
+  rank 4: 31.030 s
+  rank 5: 31.059 s
+  rank 6: 31.065 s
+  rank 7: 30.992 s
+  rank 8: 30.799 s
+  rank 9: 30.733 s
+  rank 10: 30.717 s
+  rank 11: 30.704 s
+  rank 12: 30.878 s
+  rank 13: 30.878 s
+  rank 14: 30.865 s
+  rank 15: 30.854 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 4
+Paralelo: N=5000, processos=16
+Tempo de geração:       0.691 s
+Tempo de distribuição:  4.679 s
+Tempo de cálculo:       31.210 s
+Tempo de coleta:        0.600 s
+Tempo total:            37.180 s
+Tempo de cálculo por processo:
+  rank 0: 30.984 s
+  rank 1: 30.674 s
+  rank 2: 30.662 s
+  rank 3: 30.543 s
+  rank 4: 31.210 s
+  rank 5: 31.178 s
+  rank 6: 31.164 s
+  rank 7: 31.094 s
+  rank 8: 30.858 s
+  rank 9: 30.700 s
+  rank 10: 30.708 s
+  rank 11: 30.698 s
+  rank 12: 30.902 s
+  rank 13: 30.902 s
+  rank 14: 30.932 s
+  rank 15: 30.799 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 5
+Paralelo: N=5000, processos=16
+Tempo de geração:       0.691 s
+Tempo de distribuição:  4.610 s
+Tempo de cálculo:       31.153 s
+Tempo de coleta:        0.592 s
+Tempo total:            37.047 s
+Tempo de cálculo por processo:
+  rank 0: 30.949 s
+  rank 1: 30.634 s
+  rank 2: 30.620 s
+  rank 3: 30.741 s
+  rank 4: 31.153 s
+  rank 5: 31.105 s
+  rank 6: 31.142 s
+  rank 7: 31.071 s
+  rank 8: 30.807 s
+  rank 9: 30.707 s
+  rank 10: 30.728 s
+  rank 11: 30.598 s
+  rank 12: 30.852 s
+  rank 13: 30.893 s
+  rank 14: 30.735 s
+  rank 15: 30.742 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 6
+Paralelo: N=5000, processos=16
+Tempo de geração:       0.690 s
+Tempo de distribuição:  4.613 s
+Tempo de cálculo:       31.123 s
+Tempo de coleta:        0.562 s
+Tempo total:            36.988 s
+Tempo de cálculo por processo:
+  rank 0: 30.929 s
+  rank 1: 30.864 s
+  rank 2: 30.881 s
+  rank 3: 30.892 s
+  rank 4: 31.123 s
+  rank 5: 30.951 s
+  rank 6: 31.011 s
+  rank 7: 30.980 s
+  rank 8: 30.841 s
+  rank 9: 30.643 s
+  rank 10: 30.656 s
+  rank 11: 30.654 s
+  rank 12: 30.871 s
+  rank 13: 30.857 s
+  rank 14: 30.852 s
+  rank 15: 30.831 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 7
+Paralelo: N=5000, processos=16
+Tempo de geração:       0.690 s
+Tempo de distribuição:  4.601 s
+Tempo de cálculo:       31.173 s
+Tempo de coleta:        0.580 s
+Tempo total:            37.044 s
+Tempo de cálculo por processo:
+  rank 0: 30.877 s
+  rank 1: 30.762 s
+  rank 2: 30.847 s
+  rank 3: 30.653 s
+  rank 4: 31.100 s
+  rank 5: 31.173 s
+  rank 6: 31.161 s
+  rank 7: 31.164 s
+  rank 8: 30.831 s
+  rank 9: 30.746 s
+  rank 10: 30.607 s
+  rank 11: 30.571 s
+  rank 12: 30.872 s
+  rank 13: 30.853 s
+  rank 14: 30.839 s
+  rank 15: 30.859 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 8
+Paralelo: N=5000, processos=16
+Tempo de geração:       0.691 s
+Tempo de distribuição:  4.600 s
+Tempo de cálculo:       31.111 s
+Tempo de coleta:        0.586 s
+Tempo total:            36.988 s
+Tempo de cálculo por processo:
+  rank 0: 30.940 s
+  rank 1: 30.863 s
+  rank 2: 30.846 s
+  rank 3: 30.779 s
+  rank 4: 31.110 s
+  rank 5: 31.040 s
+  rank 6: 31.101 s
+  rank 7: 31.103 s
+  rank 8: 30.828 s
+  rank 9: 30.687 s
+  rank 10: 30.676 s
+  rank 11: 30.680 s
+  rank 12: 30.879 s
+  rank 13: 30.922 s
+  rank 14: 30.826 s
+  rank 15: 30.820 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 9
+Paralelo: N=5000, processos=16
+Tempo de geração:       0.691 s
+Tempo de distribuição:  4.544 s
+Tempo de cálculo:       31.104 s
+Tempo de coleta:        0.577 s
+Tempo total:            36.916 s
+Tempo de cálculo por processo:
+  rank 0: 30.934 s
+  rank 1: 30.882 s
+  rank 2: 30.865 s
+  rank 3: 30.829 s
+  rank 4: 31.104 s
+  rank 5: 30.933 s
+  rank 6: 31.029 s
+  rank 7: 31.022 s
+  rank 8: 30.850 s
+  rank 9: 30.617 s
+  rank 10: 30.671 s
+  rank 11: 30.671 s
+  rank 12: 30.786 s
+  rank 13: 30.795 s
+  rank 14: 30.909 s
+  rank 15: 30.805 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 10
+Paralelo: N=5000, processos=16
+Tempo de geração:       0.694 s
+Tempo de distribuição:  4.673 s
+Tempo de cálculo:       31.476 s
+Tempo de coleta:        0.578 s
+Tempo total:            37.421 s
+Tempo de cálculo por processo:
+  rank 0: 30.743 s
+  rank 1: 30.305 s
+  rank 2: 30.388 s
+  rank 3: 30.391 s
+  rank 4: 31.405 s
+  rank 5: 31.363 s
+  rank 6: 31.476 s
+  rank 7: 31.380 s
+  rank 8: 30.814 s
+  rank 9: 30.670 s
+  rank 10: 30.707 s
+  rank 11: 30.632 s
+  rank 12: 30.872 s
+  rank 13: 30.874 s
+  rank 14: 30.805 s
+  rank 15: 30.915 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+Fim:    Wed Dec  2 01:12:24 -03 2026
