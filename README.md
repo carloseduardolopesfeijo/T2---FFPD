@@ -9,41 +9,6 @@ analise/      analisa.py -> execucoes.csv, resumo.md, gráficos
 relatorio/    relatório
 ```
 
-## Status (o que já foi feito e o que falta)
-
-Enunciado: `t2-processamento-paralelo.pdf` (Moodle). Feito até agora (com Claude Code):
-
-- [x] **Versão paralela** (`paralelo/`): blocos de linhas (os `N % P` primeiros processos ficam
-      com 1 linha a mais); rank 0 gera A e B, envia a cada processo o seu bloco de A e a B inteira
-      (Send/Recv, o gompi não tem Bcast/Scatter), cada um chama `multiplica`, rank 0 recebe os
-      blocos de C e chama `verifica`. Barreira entre as fases; imprime geração, distribuição,
-      cálculo, coleta, total e o tempo de cálculo de cada rank.
-      `matriz.go` = funções da sequencial copiadas sem alteração (conferido com diff).
-- [x] **Scripts dos jobs** (`jobs/`): as 10 configurações + sequencial, `hello.job`
-      (01-hello em 2 nós + lscpu), `teste-correcao.job` e `submete.sh` (limite de 2 jobs na fila).
-- [x] **Análise** (`analise/analisa.py`): CSV por execução, tabela, speedup/eficiência/Amdahl, gráficos.
-- [x] **Relatório** (`relatorio/relatorio.md`): descrição da versão paralela, seção de uso de IA
-      e referências escritas; números e respostas marcados como _preencher_.
-
-**Ainda NÃO testado**: o código nunca foi compilado (o PC onde foi escrito não tinha Go/MPI/Python).
-
-Próximos passos:
-
-1. Copiar o repositório para o cluster (`git clone`), configurar o ambiente (seção 1) e compilar (seção 2).
-   Se der erro de compilação, corrigir antes de tudo.
-2. Clonar e compilar o `lad-go-mpi` em `~/lad-go-mpi` e rodar `sbatch hello.job`.
-3. `sbatch teste-correcao.job` → todas as linhas devem ser `OK` (`Falhas: 0`).
-4. `nohup ./submete.sh > submete.log 2>&1 &` (todas as medições; demora por causa da fila).
-5. Trazer os `.out` de `saidas/` (sem editar), rodar `analise/analisa.py`.
-6. Preencher o relatório com os números de `analise/resumo.md` e os gráficos, responder as
-   perguntas, preencher nomes/conta do LAD, gerar o PDF (4 a 6 páginas) e montar o .zip de entrega.
-
-Observações:
-- Se o `mpirun` recusar `--bind-to core`/`hwthread`, trocar por `--bind-to none` e registrar no relatório.
-- Como o rank 0 envia B (200 MB) a cada processo em sequência, a distribuição cresce com P
-  (esperado no 1×32 e no 4×8) — usar isso nas perguntas 1 e 3.
-- Os caminhos `/LADAPPs/...` vêm do README do lad-go-mpi; conferir com a aula 19.
-
 ## 1. Ambiente (frontend do Atlântica, como na aula 19)
 
 ```bash
@@ -92,15 +57,20 @@ Configurações (todas com N = 5000, 10 repetições cada, nós exclusivos):
 
 Mapeamento: `--map-by ppr:K:node` (K processos por nó); `--bind-to core` até 8 por nó,
 `--bind-to hwthread` com 16 e `--bind-to none --oversubscribe` com 32.
-Se o mpirun recusar algum binding no cluster, trocar por `--bind-to none` e registrar no relatório.
 
 ## 4. Analisar
 
 ```bash
 cd analise && python3 analisa.py      # lê ../saidas/*.out
+cd ../relatorio && python3 figura_desequilibrio.py   # Figura 5 do relatório
 ```
 
 Gera `execucoes.csv` (uma linha por execução: configuração, repetição, job, tempos),
 `processos.csv` (tempo de cálculo de cada rank), `resumo.csv`/`resumo.md` (tabela do relatório)
 e os gráficos `speedup.png`, `eficiencia.png`, `fases-rede.png`, `fases-processos.png`,
 `calculo-por-processo.png`. Requer matplotlib (`pip install --user matplotlib`).
+
+Experimento de confirmação (fora das medições oficiais, ver pergunta 6 do relatório):
+`jobs/extra-1x8-no05.job` e `jobs/extra-1x4-no01.job` repetem o 1×8 e o 1×4 fixando o nó com
+`#SBATCH -w`; as saídas são `saidas/nolento-1x8.*.out` e `saidas/norapido-1x4.*.out`. A afinidade
+dos processos está em `saidas/report-bindings.txt` (`mpirun --report-bindings`).
